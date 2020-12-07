@@ -8,6 +8,7 @@ Under ".config/Unreal Engine/UnrealBuildTools/"
 Edit the file BuildConfiguration.xml
 
 
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Configuration xmlns="https://www.unrealengine.com/BuildConfiguration">
 	<BuildConfiguration>
@@ -16,3 +17,4 @@ Edit the file BuildConfiguration.xml
 		<MaxProcessorCount>6</MaxProcessorCount>
 	</LocalExecutor>
 </Configuration>
+```
