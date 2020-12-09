@@ -35,6 +35,8 @@ Error can be removed by defining the macro inside the c_cpp_properties.json file
 
 # Plugins
 
+When disabling plugins, the plugins are disabled for the whole engine. When starting the "UE4Editor", the engine will try to run with the default plugins but will find they have been disabled through another project and throw "LogModuleManager" errors.
+
 Plugins can be disabled by default for new projects. This can also help when getting errors at startup from the "LogModuleManager".
 
 ```
