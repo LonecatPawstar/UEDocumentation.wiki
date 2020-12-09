@@ -3,6 +3,7 @@ Welcome to the UEDocumentation wiki!
 Ubuntu
 
 
+
 # Intellisense
 
 ## API class macro
@@ -35,6 +36,7 @@ Error can be removed by defining the macro inside the c_cpp_properties.json file
 ```
 
 
+
 # Plugins
 
 When disabling plugins, the plugins are disabled for the whole engine. When starting the "UE4Editor", the engine will try to run with the default plugins but will find they have been disabled through another project and throw "LogModuleManager" errors.
@@ -60,6 +62,7 @@ If the UEEditor is failing to start, open an existing project (that has only the
 This will start the project wizard, complete the wizard and the project will fail to start afterwards because of the missing plugins, but you will have generated the project files including the .uproject.
 
 You can then copy the plugins information from the previous uproject to the new one, which will disable the plugins similarly to your other project.
+
 
 
 # UBT
