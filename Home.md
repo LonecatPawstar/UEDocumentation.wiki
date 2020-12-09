@@ -86,3 +86,34 @@ Basic .ignore file:
 Content
 Intermediate
 ```
+
+
+# DEFAULTS CONTENTS
+
+## .code-workspace file
+
+```
+{
+	"folders": [
+		{
+			"name": "[project name]",
+			"path": "."
+		},
+		{
+			"name": "UE4",
+			"path": "/[path]/UnrealEngine"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off"
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp",
+			"vadimcn.vscode-lldb",
+			"ms-vscode.mono-debug"
+		]
+	}
+}
+```
