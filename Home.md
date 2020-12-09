@@ -15,35 +15,25 @@ UCLASS()
 class [PROJECTNAME]_API MyActor : public AActor
 ```
 
-Error can be removed by defining the macro inside the c_cpp_properties.json file for the module.
-
-```
-{
-    "configurations": [
-        {
-            "name": "Config name (PROJECTNAME)",
-            "intelliSenseMode": "clang-x64",
-            "compileCommands": "/home/projects/PROJECTNAME/.vscode/compileCommands_PROJECTNAME.json",
-            "cStandard": "c11",
-            "cppStandard": "c++14",
-            "defines": [
-                "PROJECTNAME_API"
-            ]
-        }
-    ],
-    "version": 4
-}
-```
+Error can be removed by defining macros inside the c_cpp_properties.json file for the module.
 
 
 
 # Plugins
 
-When disabling plugins, the plugins are disabled for the whole engine. When starting the "UE4Editor", the engine will try to run with the default plugins but will find they have been disabled through another project and throw "LogModuleManager" errors.
+## Disabling
 
-## Disabling by default
+When disabling plugins and if rebuilding the C++ code of your project/engine, you can end up in a situation where the plugins aren't available/compiled.
 
-Plugins can be disabled by default for new projects. This can also help when getting errors at startup from the "LogModuleManager".
+When starting the "UE4Editor", the engine will try to run with the default plugins but will find they are unavailable in the Engine folders and throw "LogModuleManager" errors.
+
+### Compiling
+
+You can recompile the engine and the plugins. 
+
+### Default
+
+Plugins can be disabled by default for all new projects.
 
 ```
 LogModuleManager: Warning: ModuleManager: Unable to load module 'WebMMoviePlayer'  - 0 instances of that module name found.
@@ -55,13 +45,13 @@ In this case, find the plugin folder under "Engine/Plugins/Runtime/" and edit th
 "EnabledByDefault": false,
 ```
 
-## Disabling in new project
+### New project
 
-If the UEEditor is failing to start, open an existing project (that has only the required plugins), and select "new project" from the menu.
+If the UEEditor is failing to start because the defaults plugins are unavailable for your current build, open an existing project (that has the required plugins), and select "new project" from the menu.
 
 This will start the project wizard, complete the wizard and the project will fail to start afterwards because of the missing plugins, but you will have generated the project files including the .uproject.
 
-You can then copy the plugins information from the previous uproject to the new one, which will disable the plugins similarly to your other project.
+You can then copy the plugins information from the previous working .uproject file into the new .uproject file, which will disable the plugins similarly exactly as in your other project.
 
 
 
