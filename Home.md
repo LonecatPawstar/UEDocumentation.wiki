@@ -117,3 +117,38 @@ Intermediate
 	}
 }
 ```
+
+## c_cpp_properties.json
+
+```
+{
+    "configurations": [
+        {
+            "name": "[project name]Editor Editor Linux Development ([project name])",
+            "intelliSenseMode": "clang-x64",
+            "compileCommands": "/[path]/[project name]/.vscode/compileCommands_[project name].json",
+            "cStandard": "c11",
+            "cppStandard": "c++14"
+        }
+    ],
+    "version": 4
+}
+```
+
+## .uproject file
+
+```
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{00048C11-08D8-966F-DA52-468291A3B9ED}",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "[project name]",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
+```
