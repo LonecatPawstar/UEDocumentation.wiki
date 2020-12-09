@@ -76,3 +76,13 @@ Edit the file BuildConfiguration.xml
 </Configuration>
 ```
 
+# VSCode
+
+## ignore file
+
+Basic .ignore file:
+```
+.vscode
+Content
+Intermediate
+```
