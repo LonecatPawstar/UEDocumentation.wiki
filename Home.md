@@ -4,7 +4,14 @@ Ubuntu
 
 # Intellisense
 
-## Module _API class macro
+## API class macro
+
+For projects that will not be modular (i.e. most games), the macro [PROJECTNAME]_API can be deleted from the class declaration.
+
+```
+UCLASS()
+class [PROJECTNAME]_API MyActor : public AActor
+```
 
 Error can be removed by defining the macro inside the c_cpp_properties.json file for the module.
 
@@ -12,13 +19,13 @@ Error can be removed by defining the macro inside the c_cpp_properties.json file
 {
     "configurations": [
         {
-            "name": "UEScrollerTimeEditor Editor Linux Development (UEScrollerTime)",
+            "name": "Config name (PROJECTNAME)",
             "intelliSenseMode": "clang-x64",
-            "compileCommands": "/home/stuff/projects/UEScrollerTime/.vscode/compileCommands_UEScrollerTime.json",
+            "compileCommands": "/home/projects/PROJECTNAME/.vscode/compileCommands_PROJECTNAME.json",
             "cStandard": "c11",
             "cppStandard": "c++14",
             "defines": [
-                "UESCROLLERTIME_API"
+                "PROJECTNAME_API"
             ]
         }
     ],
