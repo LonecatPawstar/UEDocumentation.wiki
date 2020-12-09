@@ -33,6 +33,20 @@ Error can be removed by defining the macro inside the c_cpp_properties.json file
 }
 ```
 
+# Plugins
+
+Plugins can be disabled by default for new projects. This can also help when getting errors at startup from the "LogModuleManager".
+
+```
+LogModuleManager: Warning: ModuleManager: Unable to load module 'WebMMoviePlayer'  - 0 instances of that module name found.
+```
+
+In this case, find the plugin folder under "Engine/Plugins/Runtime/" and edit the .uplugin file to disable the plugin by default, using:
+
+```
+"EnabledByDefault": false,
+```
+
 # UBT
 
 ## Parallelization
