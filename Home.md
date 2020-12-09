@@ -21,17 +21,17 @@ Error can be removed by defining macros inside the c_cpp_properties.json file fo
 
 # Plugins
 
-## Disabling
+## Unable to load errors / disabled plugins
 
 When disabling plugins and if rebuilding the C++ code of your project/engine, you can end up in a situation where the plugins aren't available/compiled.
 
 When starting the "UE4Editor", the engine will try to run with the default plugins but will find they are unavailable in the Engine folders and throw "LogModuleManager" errors.
 
-### Compiling
+### Compiling fix
 
 You can recompile the engine and the plugins. 
 
-### Default
+### Default for new projects
 
 Plugins can be disabled by default for all new projects.
 
@@ -45,7 +45,7 @@ In this case, find the plugin folder under "Engine/Plugins/Runtime/" and edit th
 "EnabledByDefault": false,
 ```
 
-### New project
+### New project copy/paste
 
 If the UEEditor is failing to start because the defaults plugins are unavailable for your current build, open an existing project (that has the required plugins), and select "new project" from the menu.
 
