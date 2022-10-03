@@ -15,3 +15,8 @@ Or if you have created projects previously, start an existing project and then s
 
 To open an existing project, you can use:
 `./UE4Editor "[ProjectPath][ProjectName].uproject"` with project path something such as `/home/user/path/etc/`.
+
+# C++ Project in VSCode
+
+If you select a C++ project, this will open in VSCode.
+
